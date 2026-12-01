@@ -1,13 +1,5 @@
 <h1 align="center">Tech Stack</h1>
 
-```mermaid
-flowchart LR
-    A["Ansible"] --> B["Debian / Ubuntu"]
-    B --> C["Docker Compose"]
-    C --> D["FastAPI / Django"]
-    D --> E["PostgreSQL / Redis"]
-```
-
 ---
 
 ## Toolbox
